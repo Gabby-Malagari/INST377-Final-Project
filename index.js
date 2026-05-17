@@ -14,9 +14,6 @@ const supabase = createClient(
   process.env.SUPABASE_ANON_KEY
 );
 
-/* =========================
-   GET TRENDING TRACKS
-========================= */
 
 app.get("/api/trending", async (req, res) => {
   try {
