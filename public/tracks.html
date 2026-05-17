@@ -1,0 +1,48 @@
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tracks - Music Trends</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+
+<body>
+  <nav class="navbar">
+    <h2>Music Trends</h2>
+    <div>
+      <a href="index.html">Home</a>
+      <a href="tracks.html">Tracks</a>
+      <a href="about.html">About</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="card">
+      <h1>User Track Search</h1>
+      <p>Search an OpenWhyd username to view public tracks.</p>
+
+      <div class="search-row">
+        <input type="text" id="username-input" placeholder="Example: adrien" />
+        <button id="search-btn">Search</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Search Results</h2>
+      <div id="tracks-grid" class="tracks-grid">
+        <!-- JS will add tracks here -->
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Saved Tracks</h2>
+      <div id="saved-tracks" class="tracks-grid">
+        <!-- JS will add saved tracks here -->
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>

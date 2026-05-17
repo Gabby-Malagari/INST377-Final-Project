@@ -1,0 +1,43 @@
+<html>
+<head>
+    <title>Music trend Dashboard</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <h2>Music Trends</h2>
+        <div>
+        <a href="index.html">Home</a>
+        <a href="tracks.html">Tracks</a>
+        <a href="about.html">About</a>
+        </div>
+    </nav>
+
+  <header class="hero">
+    <h1>Trending Tracks Dashboard</h1>
+    <p>Explore trending music being shared across the internet using OpenWhyd data.</p>
+  </header>
+
+  <main class="container">
+  <section class="card">
+    <h2>Trending Tracks</h2>
+    <p>Explore current trending tracks.</p>
+
+    <div id="trending-swiper" class="tracks-grid">
+      <!-- JS will add track cards here -->
+    </div>
+  </section>
+
+    <section class="card">
+      <h2>Track Popularity Chart</h2>
+      <canvas id="tracksChart"></canvas>
+    </section>
+  </main>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="/js/app.js"></script>
+  
+</body>
+
+</html>
